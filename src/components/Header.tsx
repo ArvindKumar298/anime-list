@@ -30,6 +30,7 @@ interface HeaderProps {
   missingArtCount: number;
   syncStatus: SyncStatus;
   onOpenSync: () => void;
+  readOnly: boolean;
 }
 
 export function Header({
@@ -49,6 +50,7 @@ export function Header({
   missingArtCount,
   syncStatus,
   onOpenSync,
+  readOnly,
 }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
@@ -103,10 +105,12 @@ export function Header({
         </div>
 
         <div className="header-actions">
-          <button type="button" className="btn btn-primary" onClick={onOpenAdd}>
-            <Plus size={15} />
-            <span>Add</span>
-          </button>
+          {!readOnly && (
+            <button type="button" className="btn btn-primary" onClick={onOpenAdd}>
+              <Plus size={15} />
+              <span>Add</span>
+            </button>
+          )}
 
           <button
             type="button"
@@ -156,14 +160,17 @@ export function Header({
                 >
                   <Cloud size={15} />
                   <span>
-                    GitHub Sync
-                    {syncStatus === 'idle'
-                      ? ' (Synced)'
-                      : syncStatus === 'unsynced'
-                        ? ' (Unsynced)'
-                        : syncStatus === 'conflict'
-                          ? ' (Conflict)'
-                          : ''}
+                    {readOnly
+                      ? 'Owner Login (GitHub Sync)'
+                      : `GitHub Sync${
+                          syncStatus === 'idle'
+                            ? ' (Synced)'
+                            : syncStatus === 'unsynced'
+                              ? ' (Unsynced)'
+                              : syncStatus === 'conflict'
+                                ? ' (Conflict)'
+                                : ''
+                        }`}
                   </span>
                 </button>
                 <button
@@ -190,7 +197,7 @@ export function Header({
                   <FileJson size={15} />
                   <span>Export JSON Backup</span>
                 </button>
-                {missingArtCount > 0 && (
+                {!readOnly && missingArtCount > 0 && (
                   <button
                     type="button"
                     className="dropdown-item"

@@ -39,6 +39,7 @@ interface AnimeDrawerProps {
   onMoveResearchToWatched: (item: ResearchAnime) => void;
   onCacheMetadata: (title: string, meta: ExternalMetadata) => void;
   onToast: (msg: string) => void;
+  readOnly: boolean;
 }
 
 const STATUS_OPTIONS: StatusCategory[] = [
@@ -60,6 +61,7 @@ export function AnimeDrawer({
   onMoveResearchToWatched,
   onCacheMetadata,
   onToast,
+  readOnly,
 }: AnimeDrawerProps) {
   const [title, setTitle] = useState('');
   const [rating, setRating] = useState('');
@@ -257,15 +259,17 @@ export function AnimeDrawer({
               </div>
 
               <div style={{ marginTop: 'auto', display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-                <button
-                  type="button"
-                  className="btn btn-sm"
-                  onClick={handleFetch}
-                  disabled={fetching}
-                >
-                  {fetching ? <Loader2 size={13} className="spin" /> : <RefreshCw size={13} />}
-                  {metadata ? 'Refresh Live Info' : 'Fetch Art & Metadata'}
-                </button>
+                {!readOnly && (
+                  <button
+                    type="button"
+                    className="btn btn-sm"
+                    onClick={handleFetch}
+                    disabled={fetching}
+                  >
+                    {fetching ? <Loader2 size={13} className="spin" /> : <RefreshCw size={13} />}
+                    {metadata ? 'Refresh Live Info' : 'Fetch Art & Metadata'}
+                  </button>
+                )}
                 {metadata?.anilistId && (
                   <a
                     className="btn btn-sm"
@@ -294,24 +298,90 @@ export function AnimeDrawer({
 
           {fetchError && <div className="alert alert-error">{fetchError}</div>}
 
-          {/* Personal Record Editor */}
+          {/* Personal Record (Read-Only for Visitors / Editor for Owner) */}
           <div className="panel">
             <h3 className="panel-title">
-              <span>Personal Record</span>
+              <span>{readOnly ? 'Personal Notes & Status' : 'Personal Record'}</span>
               <span className="cell-muted" style={{ fontWeight: 500, textTransform: 'none' }}>
-                Never overwritten by API
+                {readOnly ? 'Read-only view' : 'Never overwritten by API'}
               </span>
             </h3>
 
-            <div className="field">
-              <label htmlFor="drawer-title">Official English Title</label>
-              <input
-                id="drawer-title"
-                className="input"
-                value={title}
-                onChange={(e) => setTitle(e.target.value)}
-              />
-            </div>
+            {readOnly ? (
+              <dl className="meta-kv-grid">
+                {isWatched ? (
+                  <>
+                    <div>
+                      <dt>Personal Rating</dt>
+                      <dd>{target.item.rating || 'Not rated'}</dd>
+                    </div>
+                    <div>
+                      <dt>Seasons / Format</dt>
+                      <dd>{target.item.seasonsInfo || '—'}</dd>
+                    </div>
+                    <div style={{ gridColumn: '1 / -1' }}>
+                      <dt>Part 2 Status</dt>
+                      <dd>
+                        <span className={`status-badge status-${target.item.status}`}>
+                          <span className="status-dot" />
+                          {STATUS_META[target.item.status].label}
+                        </span>
+                        {target.item.statusNote && (
+                          <div className="cell-muted" style={{ marginTop: 6 }}>
+                            {target.item.statusNote}
+                          </div>
+                        )}
+                      </dd>
+                    </div>
+                    {target.item.continuation && (
+                      <div style={{ gridColumn: '1 / -1' }}>
+                        <dt>Upcoming Continuation</dt>
+                        <dd>
+                          {target.item.continuation.announcedContinuation}
+                          <div className="cell-muted" style={{ marginTop: 2 }}>
+                            Expected: {target.item.continuation.expectedReleaseDate} ·{' '}
+                            {target.item.continuation.productionStatus}
+                          </div>
+                        </dd>
+                      </div>
+                    )}
+                    {target.item.notes && (
+                      <div style={{ gridColumn: '1 / -1' }}>
+                        <dt>Personal Notes</dt>
+                        <dd>{target.item.notes}</dd>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <>
+                    <div>
+                      <dt>Genre Section</dt>
+                      <dd>{RESEARCH_GENRE_META[target.item.genreSection].label}</dd>
+                    </div>
+                    <div>
+                      <dt>List</dt>
+                      <dd>Research List (Part 3)</dd>
+                    </div>
+                    {target.item.notes && (
+                      <div style={{ gridColumn: '1 / -1' }}>
+                        <dt>Notes</dt>
+                        <dd>{target.item.notes}</dd>
+                      </div>
+                    )}
+                  </>
+                )}
+              </dl>
+            ) : (
+              <>
+                <div className="field">
+                  <label htmlFor="drawer-title">Official English Title</label>
+                  <input
+                    id="drawer-title"
+                    className="input"
+                    value={title}
+                    onChange={(e) => setTitle(e.target.value)}
+                  />
+                </div>
 
             {isWatched ? (
               <>
@@ -513,6 +583,8 @@ export function AnimeDrawer({
                 </div>
               </>
             )}
+              </>
+            )}
           </div>
 
           {/* Section 1 External Overview */}
@@ -601,7 +673,7 @@ export function AnimeDrawer({
           </div>
 
           {/* Delete guard */}
-          {confirmDelete && (
+          {!readOnly && confirmDelete && (
             <div className="alert alert-error">
               Permanently remove <strong>{target.item.title}</strong> from{' '}
               <strong>{isWatched ? 'Part 1 (Master Watched List)' : 'Part 3 (Research List)'}</strong>?
@@ -631,24 +703,37 @@ export function AnimeDrawer({
         </div>
 
         <div className="drawer-footer">
-          <button
-            type="button"
-            className="btn btn-danger btn-sm"
-            onClick={() => setConfirmDelete(true)}
-          >
-            <Trash2 size={14} />
-            Remove
-          </button>
+          {readOnly ? (
+            <>
+              <span className="cell-muted" style={{ fontSize: 12.5 }}>
+                Read-only public view
+              </span>
+              <button type="button" className="btn" onClick={onClose}>
+                Close
+              </button>
+            </>
+          ) : (
+            <>
+              <button
+                type="button"
+                className="btn btn-danger btn-sm"
+                onClick={() => setConfirmDelete(true)}
+              >
+                <Trash2 size={14} />
+                Remove
+              </button>
 
-          <div style={{ display: 'flex', gap: 8 }}>
-            <button type="button" className="btn" onClick={onClose}>
-              Cancel
-            </button>
-            <button type="button" className="btn btn-primary" onClick={handleSave}>
-              <Save size={14} />
-              Save Changes
-            </button>
-          </div>
+              <div style={{ display: 'flex', gap: 8 }}>
+                <button type="button" className="btn" onClick={onClose}>
+                  Cancel
+                </button>
+                <button type="button" className="btn btn-primary" onClick={handleSave}>
+                  <Save size={14} />
+                  Save Changes
+                </button>
+              </div>
+            </>
+          )}
         </div>
       </aside>
     </div>

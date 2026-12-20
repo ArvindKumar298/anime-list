@@ -22,6 +22,7 @@ interface AuditViewProps {
   onClearCache: () => void;
   onResetSeed: () => void;
   onOpenById: (list: 'watched' | 'research', id: string) => void;
+  readOnly: boolean;
 }
 
 function formatFromLabel(from: StatusCategory | 'research' | 'new'): string {
@@ -39,6 +40,7 @@ export function AuditView({
   onClearCache,
   onResetSeed,
   onOpenById,
+  readOnly,
 }: AuditViewProps) {
   const report = useMemo(() => runDatabaseAudit(state), [state]);
   const fileRef = useRef<HTMLInputElement>(null);
@@ -70,10 +72,12 @@ export function AuditView({
           </p>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          <button type="button" className="btn" onClick={onSortAll}>
-            <ArrowDownUp size={15} />
-            Sort All A–Z
-          </button>
+          {!readOnly && (
+            <button type="button" className="btn" onClick={onSortAll}>
+              <ArrowDownUp size={15} />
+              Sort All A–Z
+            </button>
+          )}
           <button type="button" className="btn btn-primary" onClick={onExportMarkdown}>
             <FileText size={15} />
             Export Markdown
@@ -264,32 +268,36 @@ export function AuditView({
             <FileJson size={15} />
             Export JSON Backup
           </button>
-          <button type="button" className="btn" onClick={() => fileRef.current?.click()}>
-            <Upload size={15} />
-            Import JSON Backup
-          </button>
-          <input
-            ref={fileRef}
-            type="file"
-            accept=".json,application/json"
-            onChange={handleFile}
-            style={{ display: 'none' }}
-          />
-          <button type="button" className="btn" onClick={onClearCache}>
-            <Trash2 size={15} />
-            Clear Poster Cache
-          </button>
-          <button
-            type="button"
-            className="btn btn-danger"
-            onClick={() => setConfirmReset((v) => !v)}
-          >
-            <RotateCcw size={15} />
-            Reset to Seed
-          </button>
+          {!readOnly && (
+            <>
+              <button type="button" className="btn" onClick={() => fileRef.current?.click()}>
+                <Upload size={15} />
+                Import JSON Backup
+              </button>
+              <input
+                ref={fileRef}
+                type="file"
+                accept=".json,application/json"
+                onChange={handleFile}
+                style={{ display: 'none' }}
+              />
+              <button type="button" className="btn" onClick={onClearCache}>
+                <Trash2 size={15} />
+                Clear Poster Cache
+              </button>
+              <button
+                type="button"
+                className="btn btn-danger"
+                onClick={() => setConfirmReset((v) => !v)}
+              >
+                <RotateCcw size={15} />
+                Reset to Seed
+              </button>
+            </>
+          )}
         </div>
 
-        {confirmReset && (
+        {!readOnly && confirmReset && (
           <div className="alert alert-error" style={{ marginTop: 14, marginBottom: 0 }}>
             Reset all lists, ratings, notes, and logs back to the initial 20 Dec 2026 seed?
             (Export a backup first if you want to keep recent edits.)

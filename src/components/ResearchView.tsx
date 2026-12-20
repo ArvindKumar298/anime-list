@@ -19,6 +19,7 @@ interface ResearchViewProps {
   getMetadata: (title: string) => ExternalMetadata | undefined;
   onOpenResearch: (item: ResearchAnime) => void;
   onMarkWatched: (item: ResearchAnime) => void;
+  readOnly: boolean;
 }
 
 const GENRE_ORDER: ResearchGenre[] = [
@@ -33,6 +34,7 @@ export function ResearchView({
   getMetadata,
   onOpenResearch,
   onMarkWatched,
+  readOnly,
 }: ResearchViewProps) {
   const grouped = useMemo(() => {
     const q = normalizeKey(search);
@@ -110,18 +112,20 @@ export function ResearchView({
                           />
                         )}
                       </span>
-                      <button
-                        type="button"
-                        className="btn btn-icon btn-sm btn-ghost"
-                        title="Mark watched"
-                        aria-label={`Mark ${item.title} as watched`}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          onMarkWatched(item);
-                        }}
-                      >
-                        <CheckCircle2 size={16} color="var(--accent)" />
-                      </button>
+                      {!readOnly && (
+                        <button
+                          type="button"
+                          className="btn btn-icon btn-sm btn-ghost"
+                          title="Mark watched"
+                          aria-label={`Mark ${item.title} as watched`}
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            onMarkWatched(item);
+                          }}
+                        >
+                          <CheckCircle2 size={16} color="var(--accent)" />
+                        </button>
+                      )}
                     </div>
                   );
                 })}

@@ -60,6 +60,8 @@ function Dashboard() {
 
   const [syncOpen, setSyncOpen] = useState(false);
   const [syncConfig, setSyncConfig] = useState<GitHubSyncConfig | null>(() => loadSyncConfig());
+  const isOwner = Boolean(syncConfig);
+  const readOnly = !isOwner;
   const [syncStatus, setSyncStatus] = useState<SyncStatus>(() =>
     loadSyncConfig() ? 'idle' : 'disconnected'
   );
@@ -420,6 +422,7 @@ function Dashboard() {
         theme={theme}
         onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
         onOpenAdd={() => {
+          if (!isOwner) return;
           setMoveFromResearch(null);
           setAddOpen(true);
         }}
@@ -430,6 +433,7 @@ function Dashboard() {
         missingArtCount={missingTitles.length}
         syncStatus={syncStatus}
         onOpenSync={() => setSyncOpen(true)}
+        readOnly={readOnly}
       />
 
       <NavTabs
@@ -477,12 +481,14 @@ function Dashboard() {
             getMetadata={getMetadata}
             onOpenAnime={handleOpenWatched}
             onQuickRatingChange={(id, rating) => {
+              if (readOnly) return;
               dispatch({
                 type: 'UPDATE_WATCHED',
                 payload: { id, patch: { rating: rating || null } },
               });
               showToast('Personal rating updated');
             }}
+            readOnly={readOnly}
           />
         )}
 
@@ -503,9 +509,11 @@ function Dashboard() {
             getMetadata={getMetadata}
             onOpenResearch={handleOpenResearch}
             onMarkWatched={(item) => {
+              if (readOnly) return;
               setMoveFromResearch(item);
               setAddOpen(true);
             }}
+            readOnly={readOnly}
           />
         )}
 
@@ -528,6 +536,7 @@ function Dashboard() {
               showToast('Reset database to 20 Dec 2026 seed');
             }}
             onOpenById={(list, id) => setDrawerTarget({ list, id })}
+            readOnly={readOnly}
           />
         )}
       </main>
@@ -565,10 +574,11 @@ function Dashboard() {
           dispatch({ type: 'CACHE_METADATA', payload: { title, metadata } })
         }
         onToast={showToast}
+        readOnly={readOnly}
       />
 
       <AddAnimeModal
-        open={addOpen}
+        open={isOwner && addOpen}
         state={state}
         moveFromResearch={moveFromResearch}
         onClose={() => {

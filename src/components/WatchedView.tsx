@@ -31,6 +31,7 @@ interface WatchedViewProps {
   getMetadata: (title: string) => ExternalMetadata | undefined;
   onOpenAnime: (anime: WatchedAnime) => void;
   onQuickRatingChange: (id: string, rating: string) => void;
+  readOnly: boolean;
 }
 
 const STATUS_ORDER: StatusCategory[] = [
@@ -47,6 +48,7 @@ export function WatchedView({
   getMetadata,
   onOpenAnime,
   onQuickRatingChange,
+  readOnly,
 }: WatchedViewProps) {
   const [statusFilter, setStatusFilter] = useState<StatusCategory | 'all'>('all');
   const [ratedOnly, setRatedOnly] = useState(false);
@@ -310,26 +312,37 @@ export function WatchedView({
                         <span className="cell-title">{w.title}</span>
                       </div>
                     </td>
-                    <td onClick={(e) => e.stopPropagation()}>
-                      <input
-                        type="text"
-                        className="inline-rating-input"
-                        defaultValue={w.rating ?? ''}
-                        key={`${w.id}-${w.rating ?? ''}`}
-                        placeholder="—"
-                        aria-label={`Personal rating for ${w.title}`}
-                        onBlur={(e) => {
-                          const next = e.target.value.trim();
-                          if (next !== (w.rating ?? '')) {
-                            onQuickRatingChange(w.id, next);
-                          }
-                        }}
-                        onKeyDown={(e) => {
-                          if (e.key === 'Enter') {
-                            (e.target as HTMLInputElement).blur();
-                          }
-                        }}
-                      />
+                    <td onClick={readOnly ? undefined : (e) => e.stopPropagation()}>
+                      {readOnly ? (
+                        w.rating ? (
+                          <span className="rating-badge">
+                            <Star size={10} fill="currentColor" />
+                            {w.rating}
+                          </span>
+                        ) : (
+                          <span className="cell-muted">—</span>
+                        )
+                      ) : (
+                        <input
+                          type="text"
+                          className="inline-rating-input"
+                          defaultValue={w.rating ?? ''}
+                          key={`${w.id}-${w.rating ?? ''}`}
+                          placeholder="—"
+                          aria-label={`Personal rating for ${w.title}`}
+                          onBlur={(e) => {
+                            const next = e.target.value.trim();
+                            if (next !== (w.rating ?? '')) {
+                              onQuickRatingChange(w.id, next);
+                            }
+                          }}
+                          onKeyDown={(e) => {
+                            if (e.key === 'Enter') {
+                              (e.target as HTMLInputElement).blur();
+                            }
+                          }}
+                        />
+                      )}
                     </td>
                     <td>
                       <span className={`status-badge status-${w.status}`}>

@@ -4,6 +4,8 @@ import { exportDatabaseToMarkdown } from '../utils/markdownExport';
 export const SYNC_CONFIG_KEY = 'master_anime_db_github_sync_v1';
 export const GIST_JSON_FILENAME = 'master-anime-database.json';
 export const GIST_MD_FILENAME = 'MASTER_ANIME_DATABASE.md';
+export const PUBLIC_GIST_ID = '313421a7bcb416e3be3dd6ad10ca78dc';
+export const PUBLIC_GIST_OWNER = 'ArvindKumar298';
 const GITHUB_API_BASE = 'https://api.github.com';
 
 export interface GitHubSyncConfig {
@@ -245,6 +247,23 @@ export async function updateGist(
     updatedAt: data.updated_at,
     htmlUrl: data.html_url,
   };
+}
+
+/**
+ * Fetches the latest read-only database snapshot for public visitors (no token required).
+ * Uses gist.githubusercontent.com raw endpoint with cache-busting query string.
+ */
+export async function fetchPublicGistSnapshot(
+  owner: string = PUBLIC_GIST_OWNER,
+  gistId: string = PUBLIC_GIST_ID
+): Promise<RemoteDatabasePayload> {
+  const url = `https://gist.githubusercontent.com/${encodeURIComponent(owner)}/${encodeURIComponent(gistId)}/raw/${encodeURIComponent(GIST_JSON_FILENAME)}?t=${Date.now()}`;
+  const res = await fetch(url, { method: 'GET', cache: 'no-store' });
+  if (!res.ok) {
+    throw new Error(`Could not load live public list (HTTP ${res.status}).`);
+  }
+  const text = await res.text();
+  return validateRemotePayload(text);
 }
 
 /**

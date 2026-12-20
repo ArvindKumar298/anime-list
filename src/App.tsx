@@ -14,6 +14,7 @@ import {
   clearSyncConfig,
   createPrivateGist,
   fetchGist,
+  fetchPublicGistSnapshot,
   hasRemoteConflict,
   loadSyncConfig,
   mergeRemotePayload,
@@ -283,12 +284,31 @@ function Dashboard() {
     [showToast]
   );
 
-  // Auto-pull once on initial load when connected with autoSync enabled
+  // Auto-pull once on initial load:
+  // - Owner (token connected + autoSync): authenticated pull from Gist API
+  // - Public visitors (no token): read-only live snapshot from raw Gist URL
   useEffect(() => {
     const cfg = syncConfigRef.current;
-    if (cfg && cfg.autoSync) {
-      void handlePull({ silent: true });
+    if (cfg) {
+      if (cfg.autoSync) {
+        void handlePull({ silent: true });
+      }
+      return;
     }
+
+    let cancelled = false;
+    void fetchPublicGistSnapshot()
+      .then((payload) => {
+        if (cancelled) return;
+        const merged = mergeRemotePayload(stateRef.current, payload);
+        dispatch({ type: 'APPLY_REMOTE_STATE', payload: merged });
+      })
+      .catch(() => {
+        // Offline or unreachable — keep bundled seed/local copy silently
+      });
+    return () => {
+      cancelled = true;
+    };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 

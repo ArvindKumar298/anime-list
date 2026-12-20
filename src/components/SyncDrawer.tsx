@@ -206,8 +206,9 @@ export function SyncDrawer({
           {!config ? (
             <form onSubmit={handleCreate}>
               <p className="cell-muted" style={{ marginTop: 0, fontSize: 13, lineHeight: 1.5 }}>
-                Sync free between phone and laptop using a <strong>private GitHub Gist</strong>.
-                Your token stays strictly inside this browser&apos;s{' '}
+                <strong>Visitors automatically see the latest live list</strong> in read-only mode
+                (no token needed). Only the owner can push updates by connecting a GitHub token
+                below — stored strictly inside this browser&apos;s{' '}
                 <span className="mono">localStorage</span>.
               </p>
 

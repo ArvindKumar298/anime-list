@@ -6,6 +6,7 @@ import {
   createPrivateGist,
   extractRemotePayload,
   fetchGist,
+  fetchPublicGistSnapshot,
   hasRemoteConflict,
   mergeRemotePayload,
   updateGist,
@@ -108,5 +109,23 @@ describe('githubSync helpers', () => {
 
     vi.stubGlobal('fetch', vi.fn().mockResolvedValueOnce({ ok: false, status: 404 }));
     await expect(fetchGist({ token: 'ok', gistId: 'missing' })).rejects.toThrow(/404/);
+  });
+
+  it('fetches public read-only Gist snapshot without an Authorization header', async () => {
+    const payload = extractRemotePayload(SEED_DATABASE);
+    const mockFetch = vi.fn().mockResolvedValueOnce({
+      ok: true,
+      text: async () => JSON.stringify(payload),
+    });
+    vi.stubGlobal('fetch', mockFetch);
+
+    const snapshot = await fetchPublicGistSnapshot('ArvindKumar298', 'gist123');
+    expect(snapshot.watched).toHaveLength(55);
+    expect(snapshot.research).toHaveLength(43);
+
+    const [url, init] = mockFetch.mock.calls[0];
+    expect(url).toContain('https://gist.githubusercontent.com/ArvindKumar298/gist123/raw/');
+    expect(init.headers).toBeUndefined();
+    expect(init.cache).toBe('no-store');
   });
 });

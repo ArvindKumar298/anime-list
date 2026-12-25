@@ -130,8 +130,36 @@ function Dashboard() {
 
   const missingTitles = useMemo(() => {
     const all = [...state.watched.map((w) => w.title), ...state.research.map((r) => r.title)];
-    return all.filter((t) => !state.metadataCache[normalizeKey(t)]);
+    return all.filter((t) => !state.metadataCache[normalizeKey(t)]?.coverImage);
   }, [state.watched, state.research, state.metadataCache]);
+
+  const autoTriedRef = useRef<Set<string>>(new Set());
+
+  useEffect(() => {
+    if (fetchProgress) return;
+    const pending = missingTitles.filter((t) => !autoTriedRef.current.has(normalizeKey(t))).slice(0, 15);
+    if (pending.length === 0) return;
+
+    const controller = new AbortController();
+    (async () => {
+      for (const title of pending) {
+        if (controller.signal.aborted) break;
+        autoTriedRef.current.add(normalizeKey(title));
+        try {
+          const meta = await fetchFullMetadata(title, {
+            includeJikan: false,
+            signal: controller.signal,
+          });
+          dispatch({ type: 'CACHE_METADATA', payload: { title, metadata: meta } });
+        } catch {
+          // Silently skip; user can retry manually if rate-limited
+        }
+        await delay(750);
+      }
+    })();
+
+    return () => controller.abort();
+  }, [missingTitles, fetchProgress]);
 
   const flagCount = useMemo(() => {
     return runDatabaseAudit(state).verificationItems.length;

@@ -1,6 +1,6 @@
 # MASTER ANIME DATABASE – PERSONAL TRACKING SYSTEM
 
-**Last updated:** 2026-12-25  
+**Last updated:** 2026-12-28  
 **Last status verification (Part 2):** 2026-12-25  
 **Sorting rule:** Strict A–Z by full official English title (including leading articles `A` and `The`, ignoring case/punctuation; word-by-word for abbreviations).
 
@@ -191,58 +191,73 @@
 
 # PART 3 – ANIME RESEARCH LIST
 
-**Verified count:** 42 titles
+**Verified count:** 57 titles
 
-## Romance / Comedy / Slice of Life (22)
+## Romance / Comedy / Slice of Life (28)
 
-1. A Galaxy Next Door
-2. Aharen-san wa Hakarenai
-3. As the Moon, So Beautiful
-4. Chitose Is in the Ramune Bottle
-5. Kono Oto Tomare!
-6. Konohana Kitan
-7. Kubo Won't Let Me Be Invisible
-8. More Than a Married Couple, But Not Lovers
-9. My Love Story with Yamada-kun at Lv999
-10. Pseudo Harem
-11. Remake Our Life!
-12. Rich Girl Caretaker
-13. Saekano: How to Raise a Boring Girlfriend
-14. Shikimori's Not Just a Cutie
-15. Shomin Sample
-16. The Devil Is a Part-Timer!
-17. The Girl I Like Forgot Her Glasses
-18. Tune In to the Midnight Heart
-19. Uzaki-chan Wants to Hang Out!
-20. We Never Learn
-21. Wotakoi: Love Is Hard for Otaku
-22. Your Lie in April
+1. A Couple of Cuckoos *(Week 02 research)*
+2. A Galaxy Next Door
+3. Aharen-san wa Hakarenai
+4. And You Thought There Is Never a Girl Online? *(Week 02 research)*
+5. As the Moon, So Beautiful
+6. Chitose Is in the Ramune Bottle
+7. Girlfriend, Girlfriend *(Week 02 research)*
+8. How I Attended an All-Guy's Mixer *(Week 02 research)*
+9. Kono Oto Tomare!
+10. Konohana Kitan
+11. Kubo Won't Let Me Be Invisible
+12. More Than a Married Couple, But Not Lovers
+13. My Love Story with Yamada-kun at Lv999
+14. My Teen Romantic Comedy SNAFU *(Week 02 research)*
+15. Oh Boy, Was I Wrong About Her *(Week 02 research)*
+16. Pseudo Harem
+17. Remake Our Life!
+18. Rich Girl Caretaker
+19. Saekano: How to Raise a Boring Girlfriend
+20. Shikimori's Not Just a Cutie
+21. Shomin Sample
+22. The Devil Is a Part-Timer!
+23. The Girl I Like Forgot Her Glasses
+24. Tune In to the Midnight Heart
+25. Uzaki-chan Wants to Hang Out!
+26. We Never Learn
+27. Wotakoi: Love Is Hard for Otaku
+28. Your Lie in April
 
-## Action / Fantasy / Adventure / Supernatural (15)
+## Action / Fantasy / Adventure / Supernatural (22)
 
 1. Akashic Records of Bastard Magic Instructor
 2. Bakemonogatari
 3. Banished from the Hero's Party
-4. Cautious Hero: The Hero Is Overpowered but Overly Cautious
-5. Demon Sword Master of Excalibur Academy
-6. Fairies Album
-7. Fool Night
-8. Magical Explorer
-9. Nia Liston
-10. Nippon Sangoku
-11. Shangri-La Frontier
-12. Sword Art Online
-13. The Healing Magic *(Needs verification: confirm exact official title (e.g., The Wrong Way to Use Healing Magic).)*
-14. The Misfit of Demon King Academy
-15. Tokyo Revengers
+4. Beast Tamer *(Week 02 research)*
+5. Cautious Hero: The Hero Is Overpowered but Overly Cautious
+6. Demon Sword Master of Excalibur Academy
+7. Fairies Album
+8. Farming Life in Another World *(Week 02 research)*
+9. Fool Night
+10. Let This Grieving Soul Retire *(Week 02 research)*
+11. Magical Explorer
+12. MARRIAGETOXIN *(Week 02 research)*
+13. My Status as an Assassin Obviously Exceeds the Hero's *(Week 02 research)*
+14. Nia Liston
+15. Nippon Sangoku
+16. Shangri-La Frontier
+17. Sword Art Online
+18. The Daily Life of the Immortal King *(Week 02 research)*
+19. The Healing Magic *(Needs verification: confirm exact official title (e.g., The Wrong Way to Use Healing Magic).)*
+20. The Misfit of Demon King Academy
+21. Tokyo Revengers
+22. Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs *(Week 02 research)*
 
-## Movies / Other Genres (5)
+## Movies / Other Genres (7)
 
 1. Alma-chan Wants to Be a Family!
-2. Clannad
-3. Doctor Elise
-4. I Want to Eat Your Pancreas
-5. Tamako Love Story
+2. Aura: Koga Maryuin's Last War *(Week 02 research)*
+3. Clannad
+4. Doctor Elise
+5. I Want to Eat Your Pancreas
+6. Oshi no Ko *(Week 02 research)*
+7. Tamako Love Story
 
 ---
 

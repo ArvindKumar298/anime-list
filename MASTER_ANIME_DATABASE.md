@@ -1,14 +1,14 @@
 # MASTER ANIME DATABASE – PERSONAL TRACKING SYSTEM
 
 **Last updated:** 2026-12-28  
-**Last status verification (Part 2):** 2026-12-25  
+**Last status verification (Part 2):** 2026-12-28  
 **Sorting rule:** Strict A–Z by full official English title (including leading articles `A` and `The`, ignoring case/punctuation; word-by-word for abbreviations).
 
 ---
 
 # PART 1 – ENTIRE WATCHED LIST
 
-**Verified unique count:** 59 titles
+**Verified unique count:** 62 titles
 
 ## 1.1 Current watched anime (A–Z)
 
@@ -17,62 +17,65 @@
 | 1 | 86: Eighty-Six | — | Quite good. | Watched (details not yet recorded) |
 | 2 | A Sign of Affection | — | Very good. | Watched (details not yet recorded) |
 | 3 | A Silent Voice | — | — | Movie |
-| 4 | Attack on Titan | 9.40 | — | Watched (details not yet recorded) |
-| 5 | Blue Box | — | — | Watched (details not yet recorded) |
-| 6 | Bottom-Tier Character Tomozaki | — | — | Watched (details not yet recorded) |
-| 7 | Chainsaw Man | — | — | Watched (details not yet recorded) |
-| 8 | Chillin' in Another World with Level 2 Super Cheat Powers | — | — | Watched (details not yet recorded) |
-| 9 | Classroom of the Elite | — | — | Watched (details not yet recorded) |
-| 10 | Dealing with Mikadono Sisters Is a Breeze | — | — | Watched (details not yet recorded) |
-| 11 | Delicious in Dungeon | — | — | Watched (details not yet recorded) |
-| 12 | Demon Slayer | 9.00 | — | Watched (details not yet recorded) |
-| 13 | Dr. STONE | 9.49 | — | Watched (details not yet recorded) |
-| 14 | Dragon Ball | — | — | Needs verification (specify series/installment) |
-| 15 | Engaged to the Unidentified | — | I don't think there will be Season 2. | Season 1 (12 eps + 2 OVAs, 2014) |
-| 16 | Frieren: Beyond Journey's End | — | — | Watched (details not yet recorded) |
-| 17 | Fruits Basket | 9.60 | — | Watched (details not yet recorded) |
-| 18 | Hell's Paradise | — | — | Watched (details not yet recorded) |
-| 19 | Hinamatsuri | — | — | Watched (details not yet recorded) |
-| 20 | Horimiya | — | — | Watched (details not yet recorded) |
-| 21 | Hunter × Hunter | — | — | Watched (details not yet recorded) |
-| 22 | I Made Friends with the Second Prettiest Girl in My Class | — | — | Watched (deduplicated from "The Second Prettiest Girl in My Class") |
-| 23 | I'm Getting Married to a Girl I Hate in My Class | — | Disappointing++. | Watched (details not yet recorded) |
-| 24 | Jujutsu Kaisen | 9.20 | — | Watched (details not yet recorded) |
-| 25 | Kaguya-sama: Love Is War | 8.2 | — | Watched (details not yet recorded) |
-| 26 | Kakuriyo: Bed & Breakfast for Spirits | 9.50 | — | Watched (details not yet recorded) |
-| 27 | Kamisama Kiss | 9/10 | — | Watched (details not yet recorded) |
-| 28 | Love, Chunibyo & Other Delusions | — | — | Watched (details not yet recorded) |
-| 29 | Love Through a Prism | — | — | Watched (details not yet recorded) |
-| 30 | Masamune-kun's Revenge | — | — | Watched (details not yet recorded) |
-| 31 | MASHLE: MAGIC AND MUSCLES | — | — | Watched (details not yet recorded) |
-| 32 | May I Ask for One Final Thing? | — | — | Season 1 (13 eps, 2025) |
-| 33 | Mission: Yozakura Family | — | — | Watched (details not yet recorded) |
-| 34 | My Dress-Up Darling | — | — | Watched (details not yet recorded) |
-| 35 | My Happy Marriage | 9.55 | — | Watched (details not yet recorded) |
-| 36 | My Tiny Senpai | — | — | Watched (details not yet recorded) |
-| 37 | One-Punch Man | — | — | Watched (details not yet recorded) |
-| 38 | Rascal Does Not Dream of a Dreaming Girl | 9.7 | — | Movie |
-| 39 | Rascal Does Not Dream of Bunny Girl Senpai | 9.6 | — | Series |
-| 40 | Raven of the Inner Palace | — | — | Watched (details not yet recorded) |
-| 41 | Sakamoto Days | — | — | Watched (details not yet recorded) |
-| 42 | Smoking Behind the Supermarket with You | — | — | Watched (details not yet recorded) |
-| 43 | Solo Leveling | 9.00 | — | Watched (details not yet recorded) |
-| 44 | SPY × FAMILY | 8.90 | — | Watched (details not yet recorded) |
-| 45 | The 100 Girlfriends Who Really, Really, Really, Really, Really Love You | — | — | Seasons 1–3 (2023–2026); moved from Part 3 |
-| 46 | The Angel Next Door Spoils Me Rotten | — | — | Watched (details not yet recorded) |
-| 47 | The Apothecary Diaries | 8.90 | — | Watched (details not yet recorded) |
-| 48 | The Brilliant Healer's New Life in the Shadows | — | — | Watched (details not yet recorded) |
-| 49 | The Dangers in My Heart | — | — | Watched (details not yet recorded) |
-| 50 | The Eminence in Shadow | — | — | Watched (deduplicated from raw #15 & #57) |
-| 51 | The Fragrant Flower Blooms with Dignity | — | — | Watched (details not yet recorded) |
-| 52 | The Ice Guy and His Cool Female Colleague | — | — | Watched (details not yet recorded) |
-| 53 | The Quintessential Quintuplets | — | R5+comedy. | Watched (details not yet recorded) |
-| 54 | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | — | — | Watched (details not yet recorded) |
-| 55 | The Yakuza's Guide to Babysitting | — | — | Season 1 (12 eps, 2022) |
-| 56 | TONIKAWA: Over the Moon for You | — | Very good. | Watched (details not yet recorded) |
-| 57 | Violet Evergarden | 9.60 | — | Watched (details not yet recorded) |
-| 58 | Yona of the Dawn | 7.82 | — | Watched (details not yet recorded) |
-| 59 | You and I Are Polar Opposites | — | — | Watched (details not yet recorded) |
+| 4 | And You Thought There Is Never a Girl Online? | — | — | Season 1 (12 eps, 2016); moved from Part 3 |
+| 5 | Attack on Titan | 9.40 | — | Watched (details not yet recorded) |
+| 6 | Blue Box | — | — | Watched (details not yet recorded) |
+| 7 | Bottom-Tier Character Tomozaki | — | — | Watched (details not yet recorded) |
+| 8 | Chainsaw Man | — | — | Watched (details not yet recorded) |
+| 9 | Chillin' in Another World with Level 2 Super Cheat Powers | — | — | Watched (details not yet recorded) |
+| 10 | Classroom of the Elite | — | — | Watched (details not yet recorded) |
+| 11 | Dealing with Mikadono Sisters Is a Breeze | — | — | Watched (details not yet recorded) |
+| 12 | Delicious in Dungeon | — | — | Watched (details not yet recorded) |
+| 13 | Demon Slayer | 9.00 | — | Watched (details not yet recorded) |
+| 14 | Dr. STONE | 9.49 | — | Watched (details not yet recorded) |
+| 15 | Dragon Ball | — | — | Needs verification (specify series/installment) |
+| 16 | Engaged to the Unidentified | — | I don't think there will be Season 2. | Season 1 (12 eps + 2 OVAs, 2014) |
+| 17 | Frieren: Beyond Journey's End | — | — | Watched (details not yet recorded) |
+| 18 | Fruits Basket | 9.60 | — | Watched (details not yet recorded) |
+| 19 | Hell's Paradise | — | — | Watched (details not yet recorded) |
+| 20 | Hinamatsuri | — | — | Watched (details not yet recorded) |
+| 21 | Horimiya | — | — | Watched (details not yet recorded) |
+| 22 | Hunter × Hunter | — | — | Watched (details not yet recorded) |
+| 23 | I Made Friends with the Second Prettiest Girl in My Class | — | — | Watched (deduplicated from "The Second Prettiest Girl in My Class") |
+| 24 | I'm Getting Married to a Girl I Hate in My Class | — | Disappointing++. | Watched (details not yet recorded) |
+| 25 | Jujutsu Kaisen | 9.20 | — | Watched (details not yet recorded) |
+| 26 | Kaguya-sama: Love Is War | 8.2 | — | Watched (details not yet recorded) |
+| 27 | Kakuriyo: Bed & Breakfast for Spirits | 9.50 | — | Watched (details not yet recorded) |
+| 28 | Kamisama Kiss | 9/10 | — | Watched (details not yet recorded) |
+| 29 | Love, Chunibyo & Other Delusions | — | — | Watched (details not yet recorded) |
+| 30 | Love Through a Prism | — | — | Watched (details not yet recorded) |
+| 31 | Masamune-kun's Revenge | — | — | Watched (details not yet recorded) |
+| 32 | MASHLE: MAGIC AND MUSCLES | — | — | Watched (details not yet recorded) |
+| 33 | May I Ask for One Final Thing? | — | — | Season 1 (13 eps, 2025) |
+| 34 | Mission: Yozakura Family | — | — | Watched (details not yet recorded) |
+| 35 | My Dress-Up Darling | — | — | Watched (details not yet recorded) |
+| 36 | My Happy Marriage | 9.55 | — | Watched (details not yet recorded) |
+| 37 | My Tiny Senpai | — | — | Watched (details not yet recorded) |
+| 38 | Oh Boy, Was I Wrong About Her | — | — | Season 1 (12 eps, 2026); moved from Part 3 |
+| 39 | One-Punch Man | — | — | Watched (details not yet recorded) |
+| 40 | Rascal Does Not Dream of a Dreaming Girl | 9.7 | — | Movie |
+| 41 | Rascal Does Not Dream of Bunny Girl Senpai | 9.6 | — | Series |
+| 42 | Raven of the Inner Palace | — | — | Watched (details not yet recorded) |
+| 43 | Rich Girl Caretaker | — | — | Season 1 (12 eps, 2026); moved from Part 3 |
+| 44 | Sakamoto Days | — | — | Watched (details not yet recorded) |
+| 45 | Smoking Behind the Supermarket with You | — | — | Watched (details not yet recorded) |
+| 46 | Solo Leveling | 9.00 | — | Watched (details not yet recorded) |
+| 47 | SPY × FAMILY | 8.90 | — | Watched (details not yet recorded) |
+| 48 | The 100 Girlfriends Who Really, Really, Really, Really, Really Love You | — | — | Seasons 1–3 (2023–2026); moved from Part 3 |
+| 49 | The Angel Next Door Spoils Me Rotten | — | — | Watched (details not yet recorded) |
+| 50 | The Apothecary Diaries | 8.90 | — | Watched (details not yet recorded) |
+| 51 | The Brilliant Healer's New Life in the Shadows | — | — | Watched (details not yet recorded) |
+| 52 | The Dangers in My Heart | — | — | Watched (details not yet recorded) |
+| 53 | The Eminence in Shadow | — | — | Watched (deduplicated from raw #15 & #57) |
+| 54 | The Fragrant Flower Blooms with Dignity | — | — | Watched (details not yet recorded) |
+| 55 | The Ice Guy and His Cool Female Colleague | — | — | Watched (details not yet recorded) |
+| 56 | The Quintessential Quintuplets | — | R5+comedy. | Watched (details not yet recorded) |
+| 57 | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | — | — | Watched (details not yet recorded) |
+| 58 | The Yakuza's Guide to Babysitting | — | — | Season 1 (12 eps, 2022) |
+| 59 | TONIKAWA: Over the Moon for You | — | Very good. | Watched (details not yet recorded) |
+| 60 | Violet Evergarden | 9.60 | — | Watched (details not yet recorded) |
+| 61 | Yona of the Dawn | 7.82 | — | Watched (details not yet recorded) |
+| 62 | You and I Are Polar Opposites | — | — | Watched (details not yet recorded) |
 
 ## 1.2 Existing personal ratings (exact formats preserved)
 
@@ -108,8 +111,8 @@
 
 # PART 2 – WATCHED ANIME STATUS CLASSIFICATION
 
-**Checked on:** 2026-12-25  
-**Coverage check:** 12 (Cat 1) + 20 (Cat 2) + 8 (Cat 3) + 18 (Cat 4) + 1 (Needs verification) = **59 / 59 watched titles**.
+**Checked on:** 2026-12-28  
+**Coverage check:** 12 (Cat 1) + 20 (Cat 2) + 10 (Cat 3) + 19 (Cat 4) + 1 (Needs verification) = **62 / 62 watched titles**.
 
 ## CATEGORY 1 – STORY / ANIME COMPLETED (12)
 
@@ -151,37 +154,40 @@
 | 19 | The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat | Season 2 (SILVER LINK.) | Needs verification | January 13, 2027 | Scheduled |
 | 20 | Yona of the Dawn | Season 2 / anime sequel (Pierrot Films) | December 19, 2025 | TBA | Announced |
 
-## CATEGORY 3 – RELEASED IN 2026, NO CONTINUATION ANNOUNCED (8)
+## CATEGORY 3 – RELEASED IN 2026, NO CONTINUATION ANNOUNCED (10)
 
 1. **Blue Box** — Moved from provisional Cat 2. Season 2 (12 eps) aired Oct 4 – Dec 20, 2026 (Netflix sub finale Dec 27, 2026). No Season 3 announced.
 2. **Hell's Paradise** — Season 2 aired Jan 11 – Mar 2026. No official Season 3 announcement from MAPPA.
 3. **I Made Friends with the Second Prettiest Girl in My Class** — Season 1 aired Apr – Jun 2026. No Season 2 announced.
 4. **Mission: Yozakura Family** — Season 2 premiered Apr 12, 2026 (split cours through 2026). No Season 3 announced.
 5. **My Happy Marriage** — 3-episode special released globally on Netflix in October 2026 (after S2 in Jan–Apr 2025). No Season 3 announced.
-6. **Smoking Behind the Supermarket with You** — Season 1 (12 eps) aired Jul – Sep 2026. No Season 2 announced.
-7. **The 100 Girlfriends Who Really, Really, Really, Really, Really Love You** — Season 3 aired Jul 5 – Sep 20, 2026 (12 eps). No Season 4 announced.
-8. **The Angel Next Door Spoils Me Rotten** — Season 2 aired Apr – Jun 2026. No Season 3 announced.
+6. **Oh Boy, Was I Wrong About Her** — Season 1 (12 eps) aired Jul–Sep 2026. No Season 2 announced.
+7. **Rich Girl Caretaker** — Season 1 (12 eps) aired Jul 4 – Sep 19, 2026. No Season 2 announced.
+8. **Smoking Behind the Supermarket with You** — Season 1 (12 eps) aired Jul – Sep 2026. No Season 2 announced.
+9. **The 100 Girlfriends Who Really, Really, Really, Really, Really Love You** — Season 3 aired Jul 5 – Sep 20, 2026 (12 eps). No Season 4 announced.
+10. **The Angel Next Door Spoils Me Rotten** — Season 2 aired Apr – Jun 2026. No Season 3 announced.
 
-## CATEGORY 4 – WAITING / DORMANT (18)
+## CATEGORY 4 – WAITING / DORMANT (19)
 
 1. **86: Eighty-Six** — Last aired Mar 2022. No Season 2 announced.
 2. **A Sign of Affection** — Season 1 aired Jan–Mar 2024. No Season 2 announced.
-3. **Bottom-Tier Character Tomozaki** — Season 2 aired Jan–Mar 2024. No Season 3 announced.
-4. **Dealing with Mikadono Sisters Is a Breeze** — Season 1 aired Jul–Sep 2025. No Season 2 announced.
-5. **Engaged to the Unidentified** — Season 1 (12 eps + 2 OVAs) aired Jan–Mar 2014 (manga completed at 16 vols in Mar 2024; anime ended with an original finale). No Season 2 announced.
-6. **Hinamatsuri** — Season 1 aired Apr–Jun 2018. No Season 2 announced.
-7. **Hunter × Hunter** — 2011 anime ended Sep 2014. Manga intermittent; no new anime announced.
-8. **I'm Getting Married to a Girl I Hate in My Class** — Season 1 aired Jan–Mar 2025. No Season 2 announced.
-9. **Kakuriyo: Bed & Breakfast for Spirits** — Season 2 aired Oct–Dec 2025 (borderline 1-year mark); no Season 3 announced.
-10. **Masamune-kun's Revenge** — Season 2 (R) ended Sep 2023. No Season 3 announced.
-11. **May I Ask for One Final Thing?** — Season 1 (13 eps) aired Oct–Dec 2025 (1-year mark). No Season 2 announced.
-12. **My Dress-Up Darling** — Season 2 aired Jul–Sep 2025. No Season 3 announced.
-13. **My Tiny Senpai** — Season 1 aired Jul–Oct 2023. No Season 2 announced.
-14. **Raven of the Inner Palace** — Season 1 ended Dec 2022 (LN completed at 7 vols). No Season 2 announced.
-15. **The Fragrant Flower Blooms with Dignity** — Season 1 aired Jul–Sep 2025 (Netflix international Sep 7, 2025). No Season 2 announced.
-16. **The Ice Guy and His Cool Female Colleague** — Season 1 aired Jan–Mar 2023. No Season 2 announced.
-17. **The Yakuza's Guide to Babysitting** — Season 1 (12 eps) aired Jul–Sep 2022. No Season 2 announced.
-18. **TONIKAWA: Over the Moon for You** — Season 2 + High School Days (2023). No Season 3 announced.
+3. **And You Thought There Is Never a Girl Online?** — Season 1 (12 eps) aired Apr–Jun 2016. No Season 2 announced.
+4. **Bottom-Tier Character Tomozaki** — Season 2 aired Jan–Mar 2024. No Season 3 announced.
+5. **Dealing with Mikadono Sisters Is a Breeze** — Season 1 aired Jul–Sep 2025. No Season 2 announced.
+6. **Engaged to the Unidentified** — Season 1 (12 eps + 2 OVAs) aired Jan–Mar 2014 (manga completed at 16 vols in Mar 2024; anime ended with an original finale). No Season 2 announced.
+7. **Hinamatsuri** — Season 1 aired Apr–Jun 2018. No Season 2 announced.
+8. **Hunter × Hunter** — 2011 anime ended Sep 2014. Manga intermittent; no new anime announced.
+9. **I'm Getting Married to a Girl I Hate in My Class** — Season 1 aired Jan–Mar 2025. No Season 2 announced.
+10. **Kakuriyo: Bed & Breakfast for Spirits** — Season 2 aired Oct–Dec 2025 (borderline 1-year mark); no Season 3 announced.
+11. **Masamune-kun's Revenge** — Season 2 (R) ended Sep 2023. No Season 3 announced.
+12. **May I Ask for One Final Thing?** — Season 1 (13 eps) aired Oct–Dec 2025 (1-year mark). No Season 2 announced.
+13. **My Dress-Up Darling** — Season 2 aired Jul–Sep 2025. No Season 3 announced.
+14. **My Tiny Senpai** — Season 1 aired Jul–Oct 2023. No Season 2 announced.
+15. **Raven of the Inner Palace** — Season 1 ended Dec 2022 (LN completed at 7 vols). No Season 2 announced.
+16. **The Fragrant Flower Blooms with Dignity** — Season 1 aired Jul–Sep 2025 (Netflix international Sep 7, 2025). No Season 2 announced.
+17. **The Ice Guy and His Cool Female Colleague** — Season 1 aired Jan–Mar 2023. No Season 2 announced.
+18. **The Yakuza's Guide to Babysitting** — Season 1 (12 eps) aired Jul–Sep 2022. No Season 2 announced.
+19. **TONIKAWA: Over the Moon for You** — Season 2 + High School Days (2023). No Season 3 announced.
 
 ## NEEDS VERIFICATION (1)
 
@@ -191,38 +197,35 @@
 
 # PART 3 – ANIME RESEARCH LIST
 
-**Verified count:** 57 titles
+**Verified count:** 54 titles
 
-## Romance / Comedy / Slice of Life (28)
+## Romance / Comedy / Slice of Life (25)
 
 1. A Couple of Cuckoos *(Week 02 research)*
 2. A Galaxy Next Door
 3. Aharen-san wa Hakarenai
-4. And You Thought There Is Never a Girl Online? *(Week 02 research)*
-5. As the Moon, So Beautiful
-6. Chitose Is in the Ramune Bottle
-7. Girlfriend, Girlfriend *(Week 02 research)*
-8. How I Attended an All-Guy's Mixer *(Week 02 research)*
-9. Kono Oto Tomare!
-10. Konohana Kitan
-11. Kubo Won't Let Me Be Invisible
-12. More Than a Married Couple, But Not Lovers
-13. My Love Story with Yamada-kun at Lv999
-14. My Teen Romantic Comedy SNAFU *(Week 02 research)*
-15. Oh Boy, Was I Wrong About Her *(Week 02 research)*
-16. Pseudo Harem
-17. Remake Our Life!
-18. Rich Girl Caretaker
-19. Saekano: How to Raise a Boring Girlfriend
-20. Shikimori's Not Just a Cutie
-21. Shomin Sample
-22. The Devil Is a Part-Timer!
-23. The Girl I Like Forgot Her Glasses
-24. Tune In to the Midnight Heart
-25. Uzaki-chan Wants to Hang Out!
-26. We Never Learn
-27. Wotakoi: Love Is Hard for Otaku
-28. Your Lie in April
+4. As the Moon, So Beautiful
+5. Chitose Is in the Ramune Bottle
+6. Girlfriend, Girlfriend *(Week 02 research)*
+7. How I Attended an All-Guy's Mixer *(Week 02 research)*
+8. Kono Oto Tomare!
+9. Konohana Kitan
+10. Kubo Won't Let Me Be Invisible
+11. More Than a Married Couple, But Not Lovers
+12. My Love Story with Yamada-kun at Lv999
+13. My Teen Romantic Comedy SNAFU *(Week 02 research)*
+14. Pseudo Harem
+15. Remake Our Life!
+16. Saekano: How to Raise a Boring Girlfriend
+17. Shikimori's Not Just a Cutie
+18. Shomin Sample
+19. The Devil Is a Part-Timer!
+20. The Girl I Like Forgot Her Glasses
+21. Tune In to the Midnight Heart
+22. Uzaki-chan Wants to Hang Out!
+23. We Never Learn
+24. Wotakoi: Love Is Hard for Otaku
+25. Your Lie in April
 
 ## Action / Fantasy / Adventure / Supernatural (22)
 
@@ -265,6 +268,9 @@
 
 | Date | Title | From | To | Reason |
 |---|---|---|---|---|
+| 2026-12-28 | Rich Girl Caretaker | research | released_2026 | Auto-synced from chat. Season 1 (12 eps) aired Jul 4 – Sep 19, 2026. No Season 2 announced. |
+| 2026-12-28 | Oh Boy, Was I Wrong About Her | research | released_2026 | Auto-synced from chat. Season 1 (12 eps) aired Jul–Sep 2026. No Season 2 announced. |
+| 2026-12-28 | And You Thought There Is Never a Girl Online? | research | waiting_dormant | Auto-synced from chat. Season 1 (12 eps) aired Apr–Jun 2016. No Season 2 announced. |
 | 2026-12-25 | The Yakuza's Guide to Babysitting | new | waiting_dormant | Auto-synced from chat. Season 1 (12 eps) aired Jul–Sep 2022. No Season 2 announced. |
 | 2026-12-25 | The 100 Girlfriends Who Really, Really, Really, Really, Really Love You | research | released_2026 | Auto-synced from chat. Season 3 aired Jul 5 – Sep 20, 2026 (12 eps). No Season 4 announced. |
 | 2026-12-25 | May I Ask for One Final Thing? | new | waiting_dormant | Auto-synced from chat. Season 1 (13 eps) aired Oct–Dec 2025 (1-year mark). No Season 2 announced. |

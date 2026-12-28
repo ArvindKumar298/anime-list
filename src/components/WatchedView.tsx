@@ -23,7 +23,7 @@ import {
 } from '../utils/animeRules';
 import { PosterCard } from './PosterCard';
 
-type SortMode = 'az' | 'recent' | 'rating_desc' | 'rating_asc';
+type SortMode = 'az' | 'recent' | 'rating_desc';
 
 interface WatchedViewProps {
   watched: WatchedAnime[];
@@ -114,9 +114,7 @@ export function WatchedView({
       if (ra === null && rb === null) return compareTitlesAZ(a.title, b.title);
       if (ra === null) return 1;
       if (rb === null) return -1;
-      return sortMode === 'rating_desc'
-        ? rb - ra || compareTitlesAZ(a.title, b.title)
-        : ra - rb || compareTitlesAZ(a.title, b.title);
+      return rb - ra || compareTitlesAZ(a.title, b.title);
     });
   }, [watched, search, statusFilter, ratedOnly, notesOnly, sortMode]);
 
@@ -242,7 +240,6 @@ export function WatchedView({
             <option value="az">A → Z</option>
             <option value="recent">Recently Added</option>
             <option value="rating_desc">Top Rated</option>
-            <option value="rating_asc">Lowest Rated</option>
           </select>
 
           <div className="segmented" role="group" aria-label="View mode">
